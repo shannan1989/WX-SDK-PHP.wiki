@@ -1,1 +1,7 @@
-Welcome to the WX-SDK-PHP wiki!
+* 基础支持
+
+* 公众号
+
+* 小程序
+
+* 商户平台
