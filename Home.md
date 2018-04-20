@@ -1,5 +1,6 @@
 * 基础支持
--[全局 AccessToken](https://github.com/shannan1989/WX-SDK-PHP/wiki/base_access_token)
+
+    - [获取access_token](https://github.com/shannan1989/WX-SDK-PHP/wiki/access_token)
 
 * 公众号
 
